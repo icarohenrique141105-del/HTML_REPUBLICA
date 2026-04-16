@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>República dos Veteranos | Última Festa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./REPUBLICA.css">
+    <link rel="stylesheet" href="./ultima_festa.css">
+</head>
+<body>
+
+    <header class="republica-header">
+        <div class="header-content">
+            <img src="./img/logo-emblema.png" alt="Logo da República" class="header-logo">
+            <h1 class="header-title">REPÚBLICA DOS VETERANOS</h1>
+            <nav class="header-nav">
+                <a href="./republica.html">PRINCIPAL</a>
+                <a href="./avisos.html">AVISOS</a>
+                <a href="./ultima_festa.html">ÚLTIMA FESTA</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container-festa">
+        <h2>Registros da Última Farra </h2>
+        
+        <div class="carrossel">
+            <div class="foto-item">
+                <img src="./img/Festa (1).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+            </div>
+            <div class="foto-item">
+                <img src="./img/Festa (2).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+            </div>
+            <div class="foto-item">
+                <img src="./img/Festa (3).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+            </div>
+            <div class="foto-item">
+                <img src="./img/Festa (4).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+            </div>
+                <div class="foto-item">
+                    <img src="./img/Festa (5).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+                </div>
+                <div class="foto-item">
+                    <img src="./img/Festa (6).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+                </div>
+                <div class="foto-item">
+                    <img src="./img/Festa (7).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+                </div>
+                <div class="foto-item">
+                    <img src="./img/Festa (8).jpg" alt="Foto da Festa" onclick="abrirFoto(this)">
+        </div>
+    </main>
+
+    <div id="modal-foto" class="modal" onclick="fecharFoto()">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="foto-grande">
+    </div>
+
+    <script>
+        function abrirFoto(img) {
+            var modal = document.getElementById("modal-foto");
+            var imgModal = document.getElementById("foto-grande");
+            modal.style.display = "flex";
+            imgModal.src = img.src;
+        }
+
+        function fecharFoto() {
+            document.getElementById("modal-foto").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>

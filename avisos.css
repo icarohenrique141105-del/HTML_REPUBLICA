@@ -1,0 +1,149 @@
+:root {
+    --branco: #f4f4f4;
+    --preto: #000000;
+    --preto-fosco: #1a1a1a;
+    --amarelo-cerveja: #FFBF00;
+    --fundo-site: #dcdcdc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--fundo-site);
+    color: var(--preto);
+    font-family: 'Kalam', cursive;
+    padding-top: 260px;
+}
+
+.republica-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--preto-fosco);
+    z-index: 1000;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    border-bottom: 4px solid var(--amarelo-cerveja);
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+.header-logo {
+    width: 120px;
+    height: auto;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.header-title {
+    font-family: 'Kalam', cursive;
+    color: var(--amarelo-cerveja);
+    font-size: 2rem;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.header-nav a {
+    color: var(--amarelo-cerveja);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.header-nav a:hover {
+    color: var(--branco);
+}
+
+.principal {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.central {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 40px 20px;
+}
+
+.aviso {
+    width: 300px;
+    height: 420px;
+    position: relative;
+    border: 6px solid var(--preto);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--preto-fosco);
+    cursor: pointer;
+}
+
+.aviso img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.info-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.info-hover h3 {
+    color: var(--amarelo-cerveja);
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.info-hover p {
+    color: var(--branco);
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.aviso:hover .info-hover {
+    opacity: 1;
+}
+
+.aviso:hover img {
+    transform: scale(1.1);
+}

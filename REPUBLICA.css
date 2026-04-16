@@ -1,0 +1,102 @@
+:root {
+    --branco: #f4f4f4;
+    --preto: #000000;
+    --preto-fosco: #1a1a1a;
+    --amarelo-cerveja: #FFBF00;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--branco);
+    color: var(--preto);
+    font-family: 'Kalam', cursive;
+    line-height: 1.6;
+    margin: 0;
+    /* Espaço para o conteúdo começar após o menu fixo */
+    padding-top: 250px; 
+}
+
+/* --- CABEÇALHO FIXO PADRONIZADO --- */
+.republica-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--preto-fosco);
+    z-index: 1000;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    border-bottom: 4px solid var(--amarelo-cerveja);
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.header-logo {
+    width: 120px; /* Logo pequena e centralizada */
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.header-title {
+    color: var(--amarelo-cerveja);
+    font-size: 2rem;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.header-nav {
+    margin-top: 10px;
+    display: flex;
+    gap: 25px;
+}
+
+.header-nav a {
+    color: var(--amarelo-cerveja);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.header-nav a:hover {
+    color: var(--branco);
+}
+
+/* --- ESTILO DO CONTEÚDO (REGRAS E SEÇÕES) --- */
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    scroll-margin-top: 260px; /* Ajuste para o scroll suave não parar sob o menu */
+}
+
+h2 {
+    border-bottom: 2px solid var(--amarelo-cerveja);
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.lista-regras {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-regras li {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.lista-regras li::before {
+    content: "⚠️ ";
+    margin-right: 10px;
+}
